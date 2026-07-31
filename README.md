@@ -73,3 +73,7 @@ cp -R ./audit-medical-manuscript-revision-skill/skills/audit-medical-manuscript-
 - `extract_docx.py` 需要 `lxml`
 
 脚本均为本地辅助工具；涉及联网检索、数据库状态或临床试验注册信息时，应使用当前可访问的权威来源重新核验。
+
+## 许可证
+
+本仓库以 [MIT License](LICENSE) 发布。许可证仅适用于本仓库中的技能说明、通用参考资料和辅助代码，不改变待审医学材料、第三方文献、数据库或其他外部内容各自的权利与使用条件。
