@@ -1,0 +1,4 @@
+interface:
+  display_name: "医学论文审查与返修"
+  short_description: "医学论文多场景科学审查、证据核验、返修修改与交付质控"
+  default_prompt: "Use $audit-medical-manuscript-revision to audit and revise this medical manuscript with evidence, citation, bioinformatics, response-letter, and DOCX quality gates."
